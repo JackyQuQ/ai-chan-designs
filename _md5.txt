@@ -200,3 +200,16 @@ c8cbc49e5bd07c2817a27fdbf411cd52  角色\nemotron\02_三视图\nemotron 三视�
 6bba8a86aa9e294068ea0dde4c3b0e5b  角色\nemotron\04_Q版\nemotron Q版 b.png
 9d01c9d42632542036099b36876dd71e  角色\nemotron\05_头像\nemotron 头像 a.png
 f06bf80c3b5bfebd39a7fd97febf5b75  角色\nemotron\05_头像\nemotron 头像 b.png
+b53b716ed4becbbb060539efc4838502  角色\gemma\01_立绘\gemma a 中.png
+0f2de3003c5467fd98d5a2adb1185dd9  角色\gemma\01_立绘\gemma a 大.png
+307731239c5f0db61c85de9dd15fc467  角色\gemma\01_立绘\gemma a 小.png
+80d699f948b14da03adbd92378016f50  角色\gemma\01_立绘\gemma b 中.png
+c82b8f24125f7b63ed6413d71da91fe3  角色\gemma\01_立绘\gemma b 大.png
+f73e80316eff48090a62e8e5e4ecb07d  角色\gemma\01_立绘\gemma b 小.png
+ed59f358b1112c792abc19d6311a6b2f  角色\gemma\02_三视图\gemma 三视图 奇幻.png
+73edbdd6a9c5070bef4e50170ab69cd5  角色\gemma\02_三视图\gemma 三视图 科技.png
+fe48a8565efc3642649d5e467a555bf7  角色\gemma\03_补充设定\gemma 补充设定.png
+df567aecf88151bd612d799ccad3fa38  角色\gemma\04_Q版\gemma Q版 a.png
+211de148fa82afca3c7c3d20c752a3a4  角色\gemma\04_Q版\gemma Q版 b.png
+a6a936e9cce9da7c9a5b7316e18e40ce  角色\gemma\05_头像\gemma 头像 a.png
+4cc5753e42a25b9020d8bb6f3bbd3968  角色\gemma\05_头像\gemma 头像 b.png
