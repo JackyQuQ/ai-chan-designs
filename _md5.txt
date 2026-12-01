@@ -251,3 +251,16 @@ fd533c502c9e509d0e987c06f70aad63  衍生差分区\glm\01_差分立绘\glm_旗舰
 b109f17bf1bc4688ca25c9e5d2ec5cb1  衍生差分区\doubao\01_差分立绘\doubao_pro_立绘.png
 685d43dbdfc5e8691df21caf1f9bed56  衍生差分区\doubao\01_差分立绘\doubao_evolving_立绘.png
 28a5b2c5c314171ce71529c998db7ce6  衍生差分区\doubao\02_家族对比图\预览_豆包四档并排对比.png
+ceefe4707439b86c8d22a112e4798fa4  角色\mercury\01_立绘\mercury a 大.png
+c8f0841b82e8aae9b37c9dacaf89c378  角色\mercury\01_立绘\mercury a 中.png
+8ff5049af5721dfa87077ff5c80aa6c9  角色\mercury\01_立绘\mercury a 小.png
+d6b2835891bb856a125ae682d95c008d  角色\mercury\01_立绘\mercury b 大.png
+3b80be90ab2dafa7a78b7c3f63d41ffe  角色\mercury\01_立绘\mercury b 中.png
+a4ec25e1770103f392449ea1192ee8df  角色\mercury\01_立绘\mercury b 小.png
+36c822d04b3dec0b255368e6bfc1e0fe  角色\mercury\02_三视图\mercury 三视图 奇幻.png
+5f8d37cb7aa581fa8111b53b3acaa2df  角色\mercury\02_三视图\mercury 三视图 科技.png
+506f0067c922038db52b7ba6710d5049  角色\mercury\03_补充设定\mercury 补充设定.png
+0bfec400588a148cad46fed316c84b65  角色\mercury\04_Q版\mercury Q版 a.png
+313eac81862091bf53cbc765617060ea  角色\mercury\04_Q版\mercury Q版 b.png
+7d64ab252151d1605ab33647d74c1c63  角色\mercury\05_头像\mercury 头像 a.png
+6c279241902ac8973f6f058e39da59e7  角色\mercury\05_头像\mercury 头像 b.png
