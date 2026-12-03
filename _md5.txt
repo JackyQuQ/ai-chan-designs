@@ -277,3 +277,12 @@ ee5499e61aacc44bdefdfb5cf0c2f90b96df11ed2bf118d3590962d2ea87b7cd  角色\workbud
 50a0418ac86b4cbca453bb37eb7beef0b386578471587ab84d13e8d2c6bc8008  角色\workbuddy\04_Q版\workbuddy Q版 b.png
 8febb98e5894786ebaeff0227d2cfa224abac4a5f4037a7677983138b757c621  角色\workbuddy\05_头像\workbuddy 头像 a.png
 f04ea526a2a5a354c0061f9a2fe29333c8c38d8e425d7b48f26eb1dcd1a71e51  角色\workbuddy\05_头像\workbuddy 头像 b.png
+ae37ea80a9a7d7c8d4bb97941cc75a81  角色/minimax/06_表情包/01_MiniMax娘_国模要起飞了_五人版.png
+818c7234e215615083397018176ea680  角色/minimax/06_表情包/02_MiniMax娘_Q版加载中.png
+7a898439fa544ce85f35a4dc217af0e1  角色/minimax/06_表情包/03_MiniMax娘_闫俊杰是个内行.png
+0ca01d63418dbc8ef4a1320054f775d3  角色/minimax/06_表情包/04_MiniMax娘_牢外典狱长.png
+e38a2d926061be21f176dee8899635cb  角色/minimax/06_表情包/05_MiniMax娘_呆滞问号.png
+21731ce4a9bfcb9197d349a46de3dc82  角色/minimax/06_表情包/06_MiniMax娘_震惊瞳孔地震.png
+85133e11c00c190b20909681194eb774  角色/minimax/06_表情包/07_MiniMax娘_H3是个内行.png
+8ba901a8f0e0f1a9e916b8bba104c592  角色/minimax/06_表情包/08_MiniMax娘_H3是个外行.png
+865c2259705ab6673eb849dfc817beda  角色/minimax/06_表情包/09_MiniMax娘_感觉不如小大.png

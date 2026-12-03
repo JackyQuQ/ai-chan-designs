@@ -36,7 +36,7 @@
 | **MAI 娘** | 微软 Microsoft AI | 13 | ✅ 13 张齐 |
 | **混元娘** | 腾讯混元大模型（Hunyuan）| 13 | ✅ 13 张齐（玄幻×科幻）|
 | **StepFun 娘** | 阶跃星辰（StepFun）| 13 | ✅ 13 张齐（奇幻×科幻）|
-| **MiniMax 娘** | 稀宇科技 MiniMax（海螺 / 星野）| 13 | ✅ 13 张齐（奇幻×科幻，Mini/Mid/Max 三档）|
+| **MiniMax 娘** | 稀宇科技 MiniMax（海螺 / 星野）| 22 | ✅ 13 张标准包齐 + 9 张群聊表情包（[`06_表情包/`](角色/minimax/06_表情包/)，奇幻×科幻，Mini/Mid/Max 三档）|
 | **Muse 娘** | Meta Muse（Glimmer / Ember / Spark / Wonder Full）| 15 | ✅ 15 张四档满编（奇幻×科幻，含 8 张四档立绘）|
 | **Nemotron 娘** | NVIDIA Nemotron（Nano / Super / Ultra）| 13 | ✅ 13 张齐（奇幻×科幻，Nano/Super/Ultra 三档）|
 | **Gemma 娘** | Google DeepMind Gemma 4（E2B / E4B / 26B-A4B / 31B）| 13 | ✅ 13 张齐（奇幻透明工坊 × 科幻蓝图机能，三档对应端侧 / MoE / Dense；Gemini 娘的亲妹妹）|
@@ -45,7 +45,7 @@
 
 ## 待补 / 待统一化
 
-当前已收录的 **17 个角色均已收齐标准物料包**（主库共 229 张：含 Amazon Ergo 娘 13 张新入列、Mercury 娘 13 张、Gemma 娘 13 张、Muse 娘四档满编 15 张、MOSS 娘官方 IP 征集优化版 4 张、Codex 娘科技三档对比 1 张、MiMo 兔娘圆头像 1 张）。
+当前已收录的 **17 个角色均已收齐标准物料包**（主库共 238 张：含 MiniMax 娘 9 张群聊表情包新入列、Amazon Ergo 娘 13 张、Mercury 娘 13 张、Gemma 娘 13 张、Muse 娘四档满编 15 张、MOSS 娘官方 IP 征集优化版 4 张、Codex 娘科技三档对比 1 张、MiMo 兔娘圆头像 1 张）。
 
 > 只交**符合统一规格**的部分：各角色的 `常服`、`无影立绘`、`_logo`、自定义头像等**非标准分区**素材一律没有纳入，等统一化之后再补。
 > **三视图的规格是「分视角单独生成、再拼接」**——单张出图再裁出来的三视图清晰度不够，不作为正式物料交付。
