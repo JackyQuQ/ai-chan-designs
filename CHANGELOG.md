@@ -2,6 +2,14 @@
 
 格式：日期 · 版本 · 改了什么。物料会继续补齐，引用时建议带版本或日期。
 
+## v1.17.2 · 2026-12-05
+
+**MiniMax 娘设定补充：社区 MOSS-Image LoRA（[`角色/minimax/设定.md`](角色/minimax/设定.md)）**
+
+- 记录社区制作者 **蓝天 LAN-TIAN**（`lantianws666`）为本角色炼制的 MOSS-Image 角色 LoRA：`moss_minimaxgirl_v1_1500.safetensors`（rank 32 / alpha 32，1500 步，Apache-2.0），触发词 `moss_minimaxgirl`，含 `deep-sea diva outfit` / `teal cardigan outfit` 两套服装词与作者推荐参数
+- 该 LoRA 上双丸子头、渐变发色、左鬓声波发卡、六条珊瑚触手等身份锚点稳定成立
+- **本次只改设定文档，物料数量不变**（17 角色 / 238 张）
+
 ## v1.17.1 · 2026-12-03
 
 **新增 MiniMax 娘 9 张群聊表情包（[`角色/minimax/06_表情包/`](角色/minimax/06_表情包/)）**
