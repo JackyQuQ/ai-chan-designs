@@ -286,3 +286,16 @@ e38a2d926061be21f176dee8899635cb  角色/minimax/06_表情包/05_MiniMax娘_呆�
 85133e11c00c190b20909681194eb774  角色/minimax/06_表情包/07_MiniMax娘_H3是个内行.png
 8ba901a8f0e0f1a9e916b8bba104c592  角色/minimax/06_表情包/08_MiniMax娘_H3是个外行.png
 865c2259705ab6673eb849dfc817beda  角色/minimax/06_表情包/09_MiniMax娘_感觉不如小大.png
+1215363372e6767d5622ef092c3d661a  角色/wan/01_立绘/wan a 小.png
+ba17783973269fbc21128007bfc89428  角色/wan/01_立绘/wan a 中.png
+781ae52a91953656f88c7afb59d07988  角色/wan/01_立绘/wan a 大.png
+d84c022b9a29fb410bb2769c071accbd  角色/wan/01_立绘/wan b 小.png
+c47e2aa6ff65916bb0b8c950049851e6  角色/wan/01_立绘/wan b 中.png
+f14b2686a0df92e5e33dddc7ad00017b  角色/wan/01_立绘/wan b 大.png
+7f19aa3bd0faa431bb808144505ed591  角色/wan/02_三视图/wan 三视图 玄幻.png
+7fa657c78f919341dd3351bc763a5e99  角色/wan/02_三视图/wan 三视图 科技.png
+044d66cf8de1ebc629b767b95bf7d53c  角色/wan/03_补充设定/wan 补充设定.png
+e202dfd8f38dd2fe76cae6c61b7516d2  角色/wan/04_Q版/wan Q版 a.png
+1bec87f5f812a74c3a0441f1da9d08b7  角色/wan/04_Q版/wan Q版 b.png
+d4c5f00d5a51c07fe4d1ce02113ff3c9  角色/wan/05_头像/wan 头像 a.png
+2f4409e5da775912db314f8e4bb5ec76  角色/wan/05_头像/wan 头像 b.png
