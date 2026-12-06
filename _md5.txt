@@ -299,3 +299,16 @@ e202dfd8f38dd2fe76cae6c61b7516d2  角色/wan/04_Q版/wan Q版 a.png
 1bec87f5f812a74c3a0441f1da9d08b7  角色/wan/04_Q版/wan Q版 b.png
 d4c5f00d5a51c07fe4d1ce02113ff3c9  角色/wan/05_头像/wan 头像 a.png
 2f4409e5da775912db314f8e4bb5ec76  角色/wan/05_头像/wan 头像 b.png
+bd50568dc639ce666a1544855fe864ee  角色/minicpm/01_立绘/minicpm a 小.png
+2d22459b8f086938a53936eed005146b  角色/minicpm/01_立绘/minicpm a 中.png
+692aca420f62142fac22e009e3cca7d8  角色/minicpm/01_立绘/minicpm a 大.png
+875ecfbd4eab3f6ec166fe429d5e2f36  角色/minicpm/01_立绘/minicpm b 小.png
+4f076fe0431511c156cf8c1070b95d39  角色/minicpm/01_立绘/minicpm b 中.png
+058366597cef5e959f2ec8a3f4111eba  角色/minicpm/01_立绘/minicpm b 大.png
+f6420c7a4f0671c9dec76f6ff8cfc0b5  角色/minicpm/02_三视图/minicpm 三视图 玄幻.png
+2df914408d44141a1823c6fc81eb0e0b  角色/minicpm/02_三视图/minicpm 三视图 科技.png
+ab11a3c48a5e6c27bb105425f6ef15b7  角色/minicpm/03_补充设定/minicpm 补充设定.png
+e2ac5ba0f44b19dd6a918449a3e0b3e3  角色/minicpm/04_Q版/minicpm Q版 a.png
+39111a124690cdbda7206bf1b1f930be  角色/minicpm/04_Q版/minicpm Q版 b.png
+4d41bde7e53fd3a326e37550b405c7ba  角色/minicpm/05_头像/minicpm 头像 a.png
+e6748a9a1f92ad17342e728d3d70c477  角色/minicpm/05_头像/minicpm 头像 b.png
