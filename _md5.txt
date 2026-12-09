@@ -281,11 +281,11 @@ fabb5c11624ef67534e91ab04522d7ba22186fdd2ee20a1126fb58bbcc1ebc4b  角色\qoder\0
 8e2f1c5c13d300073a4517fc2efeb8137d018fa7fb25aad73286ab513eafaf5c  角色\qoder\01_立绘\qoder b 小.png
 90bd15b6f66ba738e0fb64df85ef876e7c0f7ed2c579cdaaa154c8a9f6a7c59f  角色\qoder\02_三视图\qoder 三视图 奇幻.png
 fdb510222144a9a4e34ce6c759cf855ea645c2f07e918e971a6d64698dab7eaf  角色\qoder\02_三视图\qoder 三视图 科技.png
-40b09a156abf00fcae8dc2387a03056e443ee25fb21f8130662ec9e3621d4f7a  角色\qoder\03_补充设定\qoder 补充设定.png
+832c96b0c6e721266cb86b45bd3d4eccaafbcfd6e77858cea3f1d4e917801d38  角色\qoder\03_补充设定\qoder 补充设定.png
 10a3ef4f119ba53972a0c8cce882fa1c0e3a7649e8452c95b0f93543a829c6f9  角色\qoder\04_Q版\qoder Q版 a.png
 22c0b0a4b0a0a7e5c2a047b69249c0cad501e9ba7db368d33e604673206347ef  角色\qoder\04_Q版\qoder Q版 b.png
-5d8730a2952e075613fc75ca32010c5c67a4476539fece2f5947d8ce1909138b  角色\qoder\05_头像\qoder 头像 a.png
-b7259d59b19fba48248effd039d294631e915b163230ceaf916293708183c755  角色\qoder\05_头像\qoder 头像 b.png
+c47feefa18aec0a3a74fc7fec7735ff12a2c6a31c45b2e29225606ae0f6df713  角色\qoder\05_头像\qoder 头像 a.png
+b4a8b5210d2ee78a5d26934a64266672ef284c74c78ecbe14e23603bee099ad7  角色\qoder\05_头像\qoder 头像 b.png
 867f834b172505d75c3e707d4c0ac4b391e164e215a5ed164bf8e257f24f357c  角色\step\01_立绘\step a 中.png
 a67ea0cb82c2554675b4076aefa1ae50  角色\step\01_立绘\step a 大.png
 0f37f0d25b6fd7f8b186fe73ef87254997ae49a9e1e8bb005ae6c76cbcc928ed  角色\step\01_立绘\step a 小.png
