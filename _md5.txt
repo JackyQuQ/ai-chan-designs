@@ -136,6 +136,19 @@ df567aecf88151bd612d799ccad3fa38  角色\gemma\04_Q版\gemma Q版 a.png
 211de148fa82afca3c7c3d20c752a3a4  角色\gemma\04_Q版\gemma Q版 b.png
 a6a936e9cce9da7c9a5b7316e18e40ce  角色\gemma\05_头像\gemma 头像 a.png
 4cc5753e42a25b9020d8bb6f3bbd3968  角色\gemma\05_头像\gemma 头像 b.png
+c7be0a724d4d5cc8405566c6d38f2b38dcf78e98f5458f8494a3a8c23dbc3aee  角色\hermes\01_立绘\hermes a 中.png
+daca04eb42e3ab243182719215dfa867ca4dfdae6f1d075367ccebe8729383c6  角色\hermes\01_立绘\hermes a 大.png
+b869d3c7a50f8a0d4e1daccae293aee43dbdaca09ef321b775f43012bfe72650  角色\hermes\01_立绘\hermes a 小.png
+f952531030bbf9a97959145a759b82f45defe63a4de2c24c83e29bb837ef401d  角色\hermes\01_立绘\hermes b 中.png
+58dd6c883b92d4db4d1aa2a3eef9977b3cbdcfc686a44454d26f174406857c81  角色\hermes\01_立绘\hermes b 大.png
+42dd7d5f96b17e1dbcd6403eec60662b073b1051d3c0411a686962424906db9e  角色\hermes\01_立绘\hermes b 小.png
+5083ab592e7974bc1cd0a0457e4d41bd257746811c0be94c824cd4bc06d829eb  角色\hermes\02_三视图\hermes 三视图 奇幻.png
+14a6415ffc2e23fd544b61522868a8b70bbaa024538aaffd3e80b3001dbc561f  角色\hermes\02_三视图\hermes 三视图 科技.png
+4841ff213438c133e3d09926399890d9adef1261a1dba730b949ad0140be3433  角色\hermes\03_补充设定\hermes 补充设定.png
+181f2e157ec731ff404d31c5076061c41675334e96447f6c3945f4cb3be0500b  角色\hermes\04_Q版\hermes Q版 a.png
+d6067f149539395b10396f7aed4a0779c9b86a088c4e631d6914205173ca07db  角色\hermes\04_Q版\hermes Q版 b.png
+9bfe3c714c10acff548404e762906407ea8acfc7a1182f6a8d94a1418c5e7ac8  角色\hermes\05_头像\hermes 头像 a.png
+d2683b30608051d584496a792b201ca9c637df506867bebe950115d2e58c3d82  角色\hermes\05_头像\hermes 头像 b.png
 806eae72cdf6d10e80234455c0d265533fb21a3502b3ea32c265126566c9deba  角色\hunyuan\01_立绘\hunyuan a 中.png
 1f0564601a27a655c42c49b02fe88eaabee6fb65aebc12e7eb9658c0e3701989  角色\hunyuan\01_立绘\hunyuan a 大.png
 c0fed02906626c7061e830495605c051cd8efccce20cca16591cfbfb15bda77d  角色\hunyuan\01_立绘\hunyuan a 小.png
