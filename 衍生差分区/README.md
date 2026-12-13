@@ -16,10 +16,10 @@
 |---|---|---:|---:|---|---|
 | [`gemini/`](gemini/) | **Gemini 娘（12 档元素猫耳）** | 12 | 1 | **ZipZipPipe** | Helix / Helium / Hydrogen / Sodium / Neon / Oxygen / Carbon / Argon / Barium / Cobalt / Krypton / Xenon（按真实头高排尺）；本衍生图依 CC BY-NC-SA 4.0（严禁商用） |
 | [`claude/`](claude/) | **Claude 娘（5 档）** | 5 | 1 | **ZipZipPipe** | Haiku / Sonnet / Opus / Fable / Mythos；本衍生图依 CC BY-NC-SA 4.0（严禁商用） |
-| [`chatgpt/`](chatgpt/) | **GPT 娘（4 档）** | 4 | 1 | **ZipZipPipe** | Luna / Terra / Sol / Astra；本衍生图依 CC BY-NC-SA 4.0（严禁商用） |
+| [`chatgpt/`](chatgpt/) | **GPT 娘（4 档）** | 4 | 1 | **ZipZipPipe** | Luna / Terra / Sol / Astra（6.3 星穹巨翼翻新版，11-25 旧版 2 张归档留存于 `03_旧版Astra归档_1125/`）；本衍生图依 CC BY-NC-SA 4.0（严禁商用） |
 | [`qwen/`](qwen/) | **Qwen 千问娘（4 档）** | 4 | 1 | **ZipZipPipe** | 27B / Flash / Plus / Max；本衍生图依 CC BY-NC-SA 4.0（严禁商用） |
 | [`glm/`](glm/) | **GLM 智谱娘（2 档）** | 2 | 1 | **ZipZipPipe** | GLM-Flash（极速蓝光燕尾精修版） / GLM 旗舰；本衍生图依 CC BY-NC-SA 4.0（严禁商用） |
 | [`deepseek/`](deepseek/) | **DeepSeek 娘（鲸鱼娘 · Flash 档）** | 1 | — | **上善无形 & ZipZipPipe** | DeepSeek-Flash（极速轻快水波精修版）；原角色依原作者约定遵循 **CC BY-NC**，本衍生图依 **CC BY-NC-SA 4.0**（同样严禁商用、强制保留原设计者署名） |
 | [`doubao/`](doubao/) | **豆包（4 档分级衍生改版）** | 4 | 1 | **非 ZipZipPipe 原创 · 见单独说明** | Lite / Turbo / Pro / Evolving；**未使用字节跳动官方原图作参考**，纯非商业同人衍生，详见 [`doubao/说明.md`](doubao/说明.md) |
 
-**合计**：7 个家族 · **32 张子型号差分立绘 + 6 张家族并排对比图 = 38 张**（均已做纯白底与右下角署名水印 `甶丶 · pixiv 72492206`）。
+**合计**：7 个家族 · **32 张现行子型号差分立绘 + 6 张现行家族并排对比图 + 2 张 GPT-Astra 旧版归档 = 40 张**（均已做纯白底与署名水印 `甶丶 · pixiv 72492206`）。

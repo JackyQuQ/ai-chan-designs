@@ -69,13 +69,13 @@
 |---|---|---:|---:|---|
 | **Gemini 娘（12 档元素）** | [`衍生差分区/gemini/`](衍生差分区/gemini/) | 12 | 1 | ZipZipPipe |
 | **Claude 娘（5 档含 Mythos）** | [`衍生差分区/claude/`](衍生差分区/claude/) | 5 | 1 | ZipZipPipe |
-| **GPT 娘（4 档）** | [`衍生差分区/chatgpt/`](衍生差分区/chatgpt/) | 4 | 1 | ZipZipPipe |
+| **GPT 娘（4 档 · 含 6.3 Astra 翻新与旧版归档）** | [`衍生差分区/chatgpt/`](衍生差分区/chatgpt/) | 4 | 1 | ZipZipPipe |
 | **Qwen 千问娘（4 档）** | [`衍生差分区/qwen/`](衍生差分区/qwen/) | 4 | 1 | ZipZipPipe |
 | **GLM 智谱娘（2 档）** | [`衍生差分区/glm/`](衍生差分区/glm/) | 2 | 1 | ZipZipPipe |
 | **DeepSeek 娘（Flash 档）** | [`衍生差分区/deepseek/`](衍生差分区/deepseek/) | 1 | — | 上善无形 & ZipZipPipe（CC BY-NC） |
 | **豆包（4 档分级衍生）** | [`衍生差分区/doubao/`](衍生差分区/doubao/) | 4 | 1 | 非 ZipZipPipe 原创 · 见 [`doubao/说明.md`](衍生差分区/doubao/说明.md) |
 
-详见 [`衍生差分区/README.md`](衍生差分区/README.md)（共 7 家族 / 32 张差分立绘 + 6 张并排对比图 = 38 张）。
+详见 [`衍生差分区/README.md`](衍生差分区/README.md)（共 7 家族 / 32 张现行差分立绘 + 6 张并排对比图 + 2 张旧版归档 = 40 张）。
 
 ## 整活区（非正式番外 · 社区玩梗专区）
 
