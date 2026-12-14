@@ -47,6 +47,7 @@ aac62390c9ec30aeed7ea6019f4b571d389005b45ae436d5a1cc69a311b189bb  衍生差分�
 721093da94ebbb18525dfaec6a979cfd  衍生差分区\glm\01_差分立绘\glm_flash_立绘.png
 fd533c502c9e509d0e987c06f70aad63  衍生差分区\glm\01_差分立绘\glm_旗舰_立绘.png
 47f66d2889ea14b7638188813151e610  衍生差分区\glm\02_家族对比图\预览_GLM双档并排对比.png
+c70adb4ca6988ce7e1063fc738fa95a514876cf1165db41cd202d437cff28d89  衍生差分区\kimi\01_差分立绘\kimi_k3_1_pro_立绘.png
 11cc22ea72b564710d02b5ed850c14a3  衍生差分区\qwen\01_差分立绘\qwen_27b_立绘.png
 1218477e0c09bc4dc31d23e28fd3f435  衍生差分区\qwen\01_差分立绘\qwen_flash_立绘.png
 ae5350e109696d6de1bb73fa7ffca2f1  衍生差分区\qwen\01_差分立绘\qwen_max_立绘.png
