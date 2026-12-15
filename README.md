@@ -74,12 +74,12 @@
 | **Claude 娘（5 档含 Mythos）** | [`衍生差分区/claude/`](衍生差分区/claude/) | 5 | 1 | ZipZipPipe |
 | **GPT 娘（4 档 · 含 6.3 Astra 翻新与旧版归档）** | [`衍生差分区/chatgpt/`](衍生差分区/chatgpt/) | 4 | 1 | ZipZipPipe |
 | **Qwen 千问娘（4 档）** | [`衍生差分区/qwen/`](衍生差分区/qwen/) | 4 | 1 | ZipZipPipe |
-| **GLM 智谱娘（3 档 · 含 GLM-Flash 翻新与 GLM-5.4，旧版均归档）** | [`衍生差分区/glm/`](衍生差分区/glm/) | 3 | 1 | ZipZipPipe |
+| **GLM 智谱娘（4 档 · 狐耳女仆 · 含 GLM-Flash 翻新、GLM-5.4 与 GLM-5.5，旧版均归档）** | [`衍生差分区/glm/`](衍生差分区/glm/) | 4 | 1 | ZipZipPipe |
 | **Kimi 娘（月之暗面乐手 · K3.1 Pro 档）** | [`衍生差分区/kimi/`](衍生差分区/kimi/) | 1 | — | ZipZipPipe |
 | **DeepSeek 娘（Flash 档）** | [`衍生差分区/deepseek/`](衍生差分区/deepseek/) | 1 | — | 上善无形 & ZipZipPipe（CC BY-NC） |
 | **豆包（4 档分级衍生）** | [`衍生差分区/doubao/`](衍生差分区/doubao/) | 4 | 1 | 非 ZipZipPipe 原创 · 见 [`doubao/说明.md`](衍生差分区/doubao/说明.md) |
 
-详见 [`衍生差分区/README.md`](衍生差分区/README.md)（共 8 家族 / 35 张现行差分立绘 + 6 张并排对比图 + 8 张旧版归档 = 49 张）。
+详见 [`衍生差分区/README.md`](衍生差分区/README.md)（共 8 家族 / 36 张现行差分立绘 + 6 张并排对比图 + 9 张旧版归档 = 51 张）。
 
 ## 整活区（非正式番外 · 社区玩梗专区）
 
