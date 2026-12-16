@@ -17,10 +17,10 @@
 | [`gemini/`](gemini/) | **Gemini 娘（13 档元素＆亚原子猫耳）** | 13 | 1 | **ZipZipPipe** | **Gluon（4 Flash-Lite 爆料极微幼档）** / Helix / Helium / Sodium / **Hydrogen（4 Flash 翻新版，11-25 旧版 2 张归档留存于 `03_旧版Hydrogen归档_1125/`）** / Oxygen / Neon / Barium / Argon / Carbon / Cobalt / Krypton / Xenon（按真实头高排尺，12-14 旧版十二档对比图归档留存于 `04_旧版十二档对比归档_1214/`）；本衍生图依 CC BY-NC-SA 4.0（严禁商用），详见 [`gemini/说明.md`](gemini/说明.md) |
 | [`claude/`](claude/) | **Claude 娘（5 档）** | 5 | 1 | **ZipZipPipe** | Haiku / Sonnet / Opus / Fable / Mythos；本衍生图依 CC BY-NC-SA 4.0（严禁商用） |
 | [`chatgpt/`](chatgpt/) | **GPT 娘（4 档）** | 4 | 1 | **ZipZipPipe** | Luna / Terra / Sol / Astra（6.3 星穹巨翼翻新版，11-25 旧版 2 张归档留存于 `03_旧版Astra归档_1125/`）；本衍生图依 CC BY-NC-SA 4.0（严禁商用） |
-| [`qwen/`](qwen/) | **Qwen 千问娘（4 档）** | 4 | 1 | **ZipZipPipe** | 27B / Flash / Plus / Max；本衍生图依 CC BY-NC-SA 4.0（严禁商用） |
+| [`qwen/`](qwen/) | **Qwen 千问娘（4 档）** | 4 | 1 | **ZipZipPipe** | **Qwen4-35B-A3B（4060 极轻量化海派小书童版，11-25 旧版 27B 立绘与旧四档对比图归档留存于 `03_旧版27B与旧四档对比归档_1216/`，待 Qwen4 出 27B 再扩为五档）** / Flash / Plus / Max；本衍生图依 CC BY-NC-SA 4.0（严禁商用） |
 | [`glm/`](glm/) | **GLM 智谱娘（4 档 · 狐耳女仆）** | 4 | 1 | **ZipZipPipe** | **GLM-Flash（哥特怀表小狐高定翻新版，11-25 旧版及 12-14 旧三档对比归档留存于 `04_旧版Flash归档_1125/`）** / GLM 旗舰 / **GLM-5.4（掀眼罩三标哥特长裙同体量进阶版，11-25 旧版双档对比图归档留存于 `03_旧版双档对比归档_1125/`）** / **GLM-5.5（3T 超巨完全体提前布局版 · 摘眼罩高定奶盖大女仆长，12-15 旧三档对比归档留存于 `05_旧版三档对比归档_1215/`）**；本衍生图依 CC BY-NC-SA 4.0（严禁商用），详见 [`glm/说明.md`](glm/说明.md) |
 | [`kimi/`](kimi/) | **Kimi 娘（月之暗面乐手 · K3.1 Pro 档）** | 1 | — | **ZipZipPipe** | Kimi K3.1 Pro（3T 级开源多模态旗舰 · 低音单簧管星夜交响礼服版）；本衍生图依 CC BY-NC-SA 4.0（严禁商用），详见 [`kimi/说明.md`](kimi/说明.md) |
 | [`deepseek/`](deepseek/) | **DeepSeek 娘（鲸鱼娘 · Flash 档）** | 1 | — | **上善无形 & ZipZipPipe** | DeepSeek-Flash（极速轻快水波精修版）；原角色依原作者约定遵循 **CC BY-NC**，本衍生图依 **CC BY-NC-SA 4.0**（同样严禁商用、强制保留原设计者署名） |
 | [`doubao/`](doubao/) | **豆包（4 档分级衍生改版）** | 4 | 1 | **非 ZipZipPipe 原创 · 见单独说明** | Lite / Turbo / Pro / Evolving；**未使用字节跳动官方原图作参考**，纯非商业同人衍生，详见 [`doubao/说明.md`](doubao/说明.md) |
 
-**合计**：8 个家族 · **36 张现行子型号差分立绘 + 6 张现行家族并排对比图 + 9 张旧版归档（GPT-Astra 2 张 + Gemini-Hydrogen 11-25 旧版 2 张 + Gemini 12-14 旧十二档对比 1 张 + GLM 11-25 旧双档对比 1 张 + GLM-Flash 旧版及旧三档对比 2 张 + GLM 12-15 旧三档对比 1 张）= 51 张**（均已做纯白底与署名水印 `甶丶 · pixiv 72492206`）。
+**合计**：8 个家族 · **36 张现行子型号差分立绘 + 6 张现行家族并排对比图 + 11 张旧版归档（GPT-Astra 2 张 + Gemini-Hydrogen 11-25 旧版 2 张 + Gemini 12-14 旧十二档对比 1 张 + GLM 11-25 旧双档对比 1 张 + GLM-Flash 旧版及旧三档对比 2 张 + GLM 12-15 旧三档对比 1 张 + Qwen 11-25 旧版 27B 及旧四档对比 2 张）= 53 张**（均已做纯白底与署名水印 `甶丶 · pixiv 72492206`）。
