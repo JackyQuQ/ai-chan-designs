@@ -2,6 +2,15 @@
 
 格式：日期 · 版本 · 改了什么。物料会继续补齐，引用时建议带版本或日期。
 
+## v1.39 · 2026-12-18
+
+**衍生差分区新开第 9 个家族 · Mistral 娘（`mistral`）：新增 12-17 开源发布的「Mistral 5 Nano（5.58H · 95.2B-A6.7B 单卡小妹 × 可颂双弯刀）」与「Mistral 5 Flash（6.97H · 422B-A24B 开源轻骑剑士 × 细法棍西洋刺剑）」及首张 1:1 同头高双档并排对比图（[`衍生差分区/mistral/`](衍生差分区/mistral/)，原角色设计署名 ZipZipPipe，不含原作者原图）**
+
+- **紧扣 12-17 NemoChonk 开源架构与 NVIDIA Nemotron Coalition 联训彩蛋**：结合 Mistral 5 Flash / Nano（`NemoChonk-Flash-422B-A24B-Preview` / `NemoChonk-Nano-95B-A7B-Preview`）由 Mistral AI 与 NVIDIA（Nemotron Coalition）联合预训练、采用 Gated DeltaProduct (GDP) 线性注意力＋NoPE Sparse MQA＋MXFP4 MoE 架构（非纯 Mamba 架构，故不画蛇类元素）的实机特征，在两姐妹纯象牙白×深绯红鎏金法式火枪制服内衬与腰间像素 `M` 钥匙挂坠中巧妙融入 **NVIDIA 荧光酸橙绿 `#76B900` 哑光里衬与发光绿方晶**，与原创主库 #14 `Nemotron 娘` 形成跨库联训彩蛋
+- **法式烘焙武器分级 × 1.4 头身高差姐妹对照**：承袭原版大姐「法棍巨剑」基因向下延展——**Mistral 5 Flash（6.97H）** 收束拖地宫廷裙为敏捷轻骑短燕尾裙装，斜举带抛光金属剑尖的**细法棍西洋刺剑（Ficelle Rapier）**（护手镶像素 `M` 与绿宝石核心、垂红绿双色短剑穗）；**Mistral 5 Nano（5.58H）** 采用短中庭圆眼小虎牙幼态骨相、羽毛贝雷帽与荷叶迷你裙，双手轻跳挥舞对称金黄酥皮＋抛光钢质内刃**「可颂双弯刀」**
+- **新增 Mistral 家族首张 1:1 真实头高双档对比图**：新增 [`衍生差分区/mistral/02_家族对比图/预览_Mistral双档并排对比.png`](衍生差分区/mistral/02_家族对比图/预览_Mistral双档并排对比.png)（`2520×2080` RGB，按实测颅顶→下巴头高 1:1 对齐并齐脚底），同步创建 `衍生差分区/mistral/说明.md` 并更新 `衍生差分区/README.md`、`README.md`、`_清单.json` 与 `_md5.txt`
+- **现状**：原创主库维持 **25 角色 / 368 张**；衍生差分区升级为 **9 家族 / 62 张**（40 张现行差分立绘 + 8 张现行对比图 + 14 张旧版归档）；整活区维持 **1 主题 / 12 张**；全库追踪总图数 **442 张**。
+
 ## v1.38 · 2026-12-18
 
 **衍生差分区 · Gemini 娘（`gemini`）翻新「Gemini 4 Helium（4 Flash-Lite 爆料 · 5.08H 端正翻新版 v2）」并按 1:1 真实头高刷新十四档全员全家福（[`衍生差分区/gemini/`](衍生差分区/gemini/)，原角色设计署名 ZipZipPipe；11-25 旧版 Helium 与 12-17 旧十四档对比图归档留存于 `06_旧版Helium与十四档对比归档_1218/`）**

@@ -66,7 +66,7 @@
 > [!IMPORTANT]
 > **与原创主库严格隔离**：[`衍生差分区/`](衍生差分区/) 与上方 25 位由 `@甶丶` 原创设计的 AI 娘主库（`角色/`）**完全分开**，仅收录基于社区既有热门 AI 娘形象重新绘制的多子型号 / 多参数档位改版立绘，**不含任何原作者原图**。
 > - **DeepSeek 娘（鲸鱼娘）**：原角色设计来源 **上善无形 & ZipZipPipe**（原角色依原作者约定遵循 CC BY-NC）；
-> - **Gemini / Claude / GPT / Qwen / GLM / Kimi**：原角色设计来源 **ZipZipPipe**；
+> - **Gemini / Claude / GPT / Qwen / GLM / Kimi / Mistral**：原角色设计来源 **ZipZipPipe**；
 > - **豆包（Doubao）**：单列说明，**未使用字节跳动官方原图作为参考**，仅作非商业社区衍生改版同人（详见 [`衍生差分区/doubao/说明.md`](衍生差分区/doubao/说明.md)）；
 > - 本区衍生绘制图均依 **CC BY-NC-SA 4.0** 共享（**严禁商用**，二次使用请同时保留原角色设计者与 `@甶丶` 署名；如原作者或相关权利方认为不妥，提 Issue 或联系 B 站 [@甶丶](https://space.bilibili.com/1758596086) 核实即删）。
 
@@ -78,10 +78,11 @@
 | **Qwen 千问娘（4 档 · 新增 Qwen4-35B-A3B 海派小书童，旧 27B 归档）** | [`衍生差分区/qwen/`](衍生差分区/qwen/) | 4 | 1 | ZipZipPipe |
 | **GLM 智谱娘（4 档 · 狐耳女仆 · 含 GLM-Flash 翻新、GLM-5.4 与 GLM-5.5，旧版均归档）** | [`衍生差分区/glm/`](衍生差分区/glm/) | 4 | 1 | ZipZipPipe |
 | **Kimi 娘（月之暗面乐手 · 2 档 · 新增 K3.1 Flash 银色短笛与双档对比）** | [`衍生差分区/kimi/`](衍生差分区/kimi/) | 2 | 1 | ZipZipPipe |
+| **Mistral 娘（法国火枪手猫娘 · 2 档 · 新增 Mistral 5 Nano 可颂双弯刀与 Flash 细法棍刺剑）** | [`衍生差分区/mistral/`](衍生差分区/mistral/) | 2 | 1 | ZipZipPipe |
 | **DeepSeek 娘（Flash 档）** | [`衍生差分区/deepseek/`](衍生差分区/deepseek/) | 1 | — | 上善无形 & ZipZipPipe（CC BY-NC） |
 | **豆包（4 档分级衍生）** | [`衍生差分区/doubao/`](衍生差分区/doubao/) | 4 | 1 | 非 ZipZipPipe 原创 · 见 [`doubao/说明.md`](衍生差分区/doubao/说明.md) |
 
-详见 [`衍生差分区/README.md`](衍生差分区/README.md)（共 8 家族 / 38 张现行差分立绘 + 7 张并排对比图 + 14 张旧版归档 = 59 张）。
+详见 [`衍生差分区/README.md`](衍生差分区/README.md)（共 9 家族 / 40 张现行差分立绘 + 8 张并排对比图 + 14 张旧版归档 = 62 张）。
 
 ## 整活区（非正式番外 · 社区玩梗专区）
 
