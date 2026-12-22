@@ -224,11 +224,11 @@ c78aa26b753ead120ee551daadaf2577  角色\ling\04_Q版\ling Q版 b.png
 195faaa0458e4a0e40139ae1ba21ac02  角色\ling\05_头像\ling 头像 a.png
 e3909aee6bdb5585c4ae87988cf5bc6a  角色\ling\05_头像\ling 头像 b.png
 3f539b63f307f953547efeda60f46f52  角色\longcat\01_立绘\longcat a 中.png
-5ffd4f15cf65a7cbb5f45247ef814033  角色\longcat\01_立绘\longcat a 大.png
-38df48a5e1b1f9a9b98becfcfe8e6817  角色\longcat\01_立绘\longcat a 小.png
+b522b03cb9948a5c270b244f731b5d66  角色\longcat\01_立绘\longcat a 大.png
+88d441a208aad3021b9ed77200889db6  角色\longcat\01_立绘\longcat a 小.png
 4b435c110f6eb44b826abad48faedefc  角色\longcat\01_立绘\longcat b 中.png
-6e149738353431a8b4628567c1c471d1  角色\longcat\01_立绘\longcat b 大.png
-f6f1d6a288ba97ec85b7aca52f5e0602  角色\longcat\01_立绘\longcat b 小.png
+41230deefaaaf8451bea8f0d42250db5  角色\longcat\01_立绘\longcat b 大.png
+8dc975d40f41b3d548d1e9c2a1e50432  角色\longcat\01_立绘\longcat b 小.png
 ab1b555ea46cf1c2c5a2879dbfa97ce3  角色\longcat\02_三视图\lca_三视图_含部件.png
 ae975c9f896cfe967bd5ee591a7d1608  角色\longcat\02_三视图\lcb_三视图_含部件.png
 433cea8e55d4a3163b06159ddbb46f03  角色\longcat\03_补充设定\LongCat娘｜双世界隐藏细节.png
@@ -236,6 +236,10 @@ d505c19b92ee1f42a87d0bde5ec53ae4  角色\longcat\04_Q版\Q版a.png
 cac60467a6e48a5880acc5068bafd8f1  角色\longcat\04_Q版\Q版b.png
 cc3e8548434bbf81a28184475dd08733  角色\longcat\05_头像\头像a.png
 dcfa51e7191476c6c78e98e1ae2608e9  角色\longcat\05_头像\头像b.png
+5ffd4f15cf65a7cbb5f45247ef814033  角色\longcat\06_旧版大小档归档_1222\longcat a 大_旧版_1105.png
+38df48a5e1b1f9a9b98becfcfe8e6817  角色\longcat\06_旧版大小档归档_1222\longcat a 小_旧版_1105.png
+6e149738353431a8b4628567c1c471d1  角色\longcat\06_旧版大小档归档_1222\longcat b 大_旧版_1105.png
+f6f1d6a288ba97ec85b7aca52f5e0602  角色\longcat\06_旧版大小档归档_1222\longcat b 小_旧版_1105.png
 001bb196c65679b4d36f6425fe2fdd38  角色\mai\01_立绘\mai a 中.png
 51dc0c2b09dd31fb8d522776b701b0fa  角色\mai\01_立绘\mai a 大.png
 4c81e73c735e345975d4fb92d66ddff1  角色\mai\01_立绘\mai a 小.png
