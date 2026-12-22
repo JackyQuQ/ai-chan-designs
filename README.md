@@ -77,7 +77,7 @@
 | 衍生家族 | 目录 | 差分立绘 | 对比图 | 原角色设计来源 |
 |---|---|---:|---:|---|
 | **Gemini 娘（14 档 · 含 16 位两行 Google 猫娘大家族图、Helium GA 与 Titanium，旧版归档）** | [`衍生差分区/gemini/`](衍生差分区/gemini/) | 14 | 2 | ZipZipPipe（合图联动原创 Gemma/NB） |
-| **Claude 娘（5 档 · 12-19 全员翻新统色，11-25 旧版归档）** | [`衍生差分区/claude/`](衍生差分区/claude/) | 5 | 1 | ZipZipPipe |
+| **Claude 娘（5 档 · 12-23 升级 Sonnet 5.6 / Opus 5.6 并刷新五档并排对比，旧版均归档）** | [`衍生差分区/claude/`](衍生差分区/claude/) | 5 | 1 | ZipZipPipe |
 | **GPT 娘（5 档 · 12-22 新增 GPT-Ada 后训练同档并刷新五档并排对比，旧版均归档）** | [`衍生差分区/chatgpt/`](衍生差分区/chatgpt/) | 5 | 1 | ZipZipPipe |
 | **Qwen 千问娘（4 档 · 12-20 全员海派翻新统一，旧 27B 与旧三档均归档）** | [`衍生差分区/qwen/`](衍生差分区/qwen/) | 4 | 1 | ZipZipPipe |
 | **GLM 智谱娘（4 档 · 狐耳女仆 · 含 GLM-Flash 翻新、GLM-5.4 与 GLM-5.5，旧版均归档）** | [`衍生差分区/glm/`](衍生差分区/glm/) | 4 | 1 | ZipZipPipe |
@@ -86,7 +86,7 @@
 | **DeepSeek 娘（Flash 档）** | [`衍生差分区/deepseek/`](衍生差分区/deepseek/) | 1 | — | 上善无形 & ZipZipPipe（CC BY-NC） |
 | **豆包（4 档分级衍生）** | [`衍生差分区/doubao/`](衍生差分区/doubao/) | 4 | 1 | 非 ZipZipPipe 原创 · 见 [`doubao/说明.md`](衍生差分区/doubao/说明.md) |
 
-详见 [`衍生差分区/README.md`](衍生差分区/README.md)（共 9 家族 / 41 张现行差分立绘 + 9 张并排对比图 + 34 张旧版归档 = 84 张）。
+详见 [`衍生差分区/README.md`](衍生差分区/README.md)（共 9 家族 / 41 张现行差分立绘 + 9 张并排对比图 + 37 张旧版归档 = 87 张）。
 
 ## 限定皮肤区（节日 / 主题大立绘限定皮肤）
 
