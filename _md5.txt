@@ -73,9 +73,11 @@ fd533c502c9e509d0e987c06f70aad63  衍生差分区\glm\01_差分立绘\glm_旗舰
 721093da94ebbb18525dfaec6a979cfd  衍生差分区\glm\04_旧版Flash归档_1125\glm_flash_立绘_旧版_1125.png
 f6bf0e31ce9592fe774f47735330f69a  衍生差分区\glm\04_旧版Flash归档_1125\预览_GLM三档并排对比_旧版Flash_1214.png
 81375c6eb209c571f95eed63e35179a4  衍生差分区\glm\05_旧版三档对比归档_1215\预览_GLM三档并排对比_1215.png
-afa5eb76580c204f66f5716fef2722b6  衍生差分区\kimi\01_差分立绘\kimi_k3_1_flash_立绘.png
 d131cd928c1007c723cd2c1afc5ae199  衍生差分区\kimi\01_差分立绘\kimi_k3_1_pro_立绘.png
-8d1575700a3067da5397e1bd6ec4a586  衍生差分区\kimi\02_家族对比图\预览_Kimi双档并排对比.png
+57c2f0f79360592d96a44c207e5e41d1  衍生差分区\kimi\01_差分立绘\kimi_k3_2_flash_立绘.png
+b4bd612aee91807ddacc295f05234a78  衍生差分区\kimi\02_家族对比图\预览_Kimi双档并排对比.png
+afa5eb76580c204f66f5716fef2722b6  衍生差分区\kimi\03_旧版K3.2Flash与1218对比归档_1222\kimi_k3_2_flash_立绘_1218旧版.png
+8d1575700a3067da5397e1bd6ec4a586  衍生差分区\kimi\03_旧版K3.2Flash与1218对比归档_1222\预览_Kimi双档并排对比_1218旧版.png
 237c441f895c4decd1d9145afa066659  衍生差分区\mistral\01_差分立绘\mistral_5_flash_立绘.png
 306faf0049f64c702b832f3d7db2fef3  衍生差分区\mistral\01_差分立绘\mistral_5_nano_立绘.png
 75ff1a63201c2e22f8e4e0ca5f099e42  衍生差分区\mistral\02_家族对比图\预览_Mistral双档并排对比.png
