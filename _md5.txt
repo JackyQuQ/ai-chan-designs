@@ -10,11 +10,12 @@ c93ccef4db7e5755dc2ddaa4e7981c66  整活区\liangwenfeng\03_衍生插画_非角�
 4b77a22596f468d2a15b892a77654757  整活区\liangwenfeng\03_衍生插画_非角色锚点\梁文锋娘 右侧颜写白板.png
 19bced2fcf8805600ffa7c4ee3942ddb  整活区\liangwenfeng\03_衍生插画_非角色锚点\梁文锋娘 日常九宫格.png
 2588ab8d5b8f72665e5ea899a909b655  整活区\liangwenfeng\03_衍生插画_非角色锚点\梁文锋娘 海边咖啡馆.png
+a73e7a88e0ce851c736241270fe5a9dd  衍生差分区\chatgpt\01_差分立绘\gpt_ada_立绘.png
 5e30e2307aa194bd11dd6c7db36ec6e9  衍生差分区\chatgpt\01_差分立绘\gpt_astra_立绘.png
 ace054d13670ce2b75ba279bb9003523  衍生差分区\chatgpt\01_差分立绘\gpt_luna_立绘.png
 63b18dc64ee0b298f304e7448c93a950  衍生差分区\chatgpt\01_差分立绘\gpt_sol_立绘.png
 f55a0be9fa29bc5de383e7e798f51925  衍生差分区\chatgpt\01_差分立绘\gpt_terra_立绘.png
-c804c72d405396d221e1031da0d59b69  衍生差分区\chatgpt\02_家族对比图\预览_GPT四档并排对比.png
+429dc93ee4dc322e243d8b022aca59ff  衍生差分区\chatgpt\02_家族对比图\预览_GPT五档并排对比.png
 91bba0c41a2387af587b223f5bc74db9  衍生差分区\chatgpt\03_旧版Astra归档_1125\gpt_astra_立绘_旧版_1125.png
 c255f9156cc5e1c781e244d12d3709ee  衍生差分区\chatgpt\03_旧版Astra归档_1125\预览_GPT四档并排对比_旧版_1125.png
 a672b7e24b3f7bc011a9eaa76c5e1966  衍生差分区\chatgpt\04_旧版四档与1213对比归档_1221\gpt_astra_立绘_旧版_1213暖肤.png
@@ -22,6 +23,7 @@ a4fcd0f53e502c7612dec28fa9b92976  衍生差分区\chatgpt\04_旧版四档与1213
 891ba32e4c1cb11c576bf5fad97905b9  衍生差分区\chatgpt\04_旧版四档与1213对比归档_1221\gpt_sol_立绘_旧版_1125.png
 5376c99581f8fabc8f80a3ce1d893029  衍生差分区\chatgpt\04_旧版四档与1213对比归档_1221\gpt_terra_立绘_旧版_1125.png
 3ba968e30a20dfd97ad4fe2113a28761  衍生差分区\chatgpt\04_旧版四档与1213对比归档_1221\预览_GPT四档并排对比_旧版_1213.png
+c804c72d405396d221e1031da0d59b69  衍生差分区\chatgpt\05_旧版四档对比归档_1222\预览_GPT四档并排对比_旧版_1221.png
 8fdb466c1077375ac44600d6fe23a8d0  衍生差分区\claude\01_差分立绘\claude_fable_立绘.png
 5d1d6c85a4c4606bf8f5441e522c6f95  衍生差分区\claude\01_差分立绘\claude_haiku_立绘.png
 5a7f1585f84d081f917bd762c8154556  衍生差分区\claude\01_差分立绘\claude_mythos_立绘.png
