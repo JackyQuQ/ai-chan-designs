@@ -186,10 +186,10 @@ fddce964630ac40e59c93ecc12339d52  角色\hermes\04_Q版\hermes Q版 a.png
 07cbe35e397e93b2a75afa666b124a46  角色\hermes\05_头像\hermes 头像 b.png
 7c439679ef57493fdaa7d16e4e71494d  角色\hunyuan\01_立绘\hunyuan a 中.png
 c156994ecf72db047235c42d07ff974f  角色\hunyuan\01_立绘\hunyuan a 大.png
-bf221f59e5438bb915e14671aca0a547  角色\hunyuan\01_立绘\hunyuan a 小.png
+bb033678ea775c1396fa803e68929054  角色\hunyuan\01_立绘\hunyuan a 小.png
 bb12ca83001b7d1fcaa450a779e9028d  角色\hunyuan\01_立绘\hunyuan b 中.png
 1a8a19409d7e2136fd40ac1c21955fdf  角色\hunyuan\01_立绘\hunyuan b 大.png
-f7e225660bfe540846ed10b6bbc1e8b8  角色\hunyuan\01_立绘\hunyuan b 小.png
+2eb0e581c7983670dc51b22dc2c1d4d5  角色\hunyuan\01_立绘\hunyuan b 小.png
 1a0f595a1e2d459b04267f2cc88ce27e  角色\hunyuan\02_三视图\hunyuan 三视图 玄幻.png
 eaf0b702d0da46ba4f671032de9d6853  角色\hunyuan\02_三视图\hunyuan 三视图 科技.png
 3fddd75be7af6f621442670df856e745  角色\hunyuan\03_补充设定\hunyuan 补充设定.png
@@ -197,6 +197,8 @@ eaf0b702d0da46ba4f671032de9d6853  角色\hunyuan\02_三视图\hunyuan 三视图 
 24b5784961016c0b7cc228b8c225014c  角色\hunyuan\04_Q版\hunyuan Q版 b.png
 77565f5050ebda00a5253a056182cc62  角色\hunyuan\05_头像\hunyuan 头像 a.png
 f6ba1e12f2a47202e2875e12a6286bd9  角色\hunyuan\05_头像\hunyuan 头像 b.png
+bf221f59e5438bb915e14671aca0a547  角色\hunyuan\06_旧版小档归档_1222\hunyuan a 小_旧版_1124.png
+f7e225660bfe540846ed10b6bbc1e8b8  角色\hunyuan\06_旧版小档归档_1222\hunyuan b 小_旧版_1124.png
 1f65d0981b0e17879e3bcedd59aef6c3  角色\kling\01_立绘\kling a 中.png
 d2034ed559652dbd0f0fe8188d42bf97  角色\kling\01_立绘\kling a 大.png
 e3d48c4d70600755158902b6885730f0  角色\kling\01_立绘\kling a 小.png
