@@ -1,6 +1,6 @@
 {
   "角色数": 27,
-  "图片数": 406,
+  "图片数": 409,
   "生成时间": "2026-12-27",
   "许可": "CC BY-NC-SA 4.0",
   "作者": "@甶丶",
@@ -3692,6 +3692,30 @@
       "文件": "角色\\seed\\05_头像\\seed 头像 b.png",
       "字节": 2224494,
       "sha256": "f7ba57f32a1aa2b4d9ed9988fbbf8ec79c2e8b667e41224805982b9af594dac3",
+      "修改时间": "2026-12-27"
+    },
+    {
+      "角色": "seed",
+      "分区": "07_同源多模态姐妹_Seedream与Seedance",
+      "文件": "角色\\seed\\07_同源多模态姐妹_Seedream与Seedance\\seedance_立绘.png",
+      "字节": 1400686,
+      "sha256": "af2ac88e59462b33bdac1c86f3313ede497113dc01317da7d430e4973fd8ba7e",
+      "修改时间": "2026-12-27"
+    },
+    {
+      "角色": "seed",
+      "分区": "07_同源多模态姐妹_Seedream与Seedance",
+      "文件": "角色\\seed\\07_同源多模态姐妹_Seedream与Seedance\\seedream_立绘.png",
+      "字节": 1111463,
+      "sha256": "64c42bc4499ca0e27c7f695fed52dabe12adb2e8499280e68cc19d034700d8f4",
+      "修改时间": "2026-12-27"
+    },
+    {
+      "角色": "seed",
+      "分区": "07_同源多模态姐妹_Seedream与Seedance",
+      "文件": "角色\\seed\\07_同源多模态姐妹_Seedream与Seedance\\预览_ByteDance_Seed三姐妹全家福_1比1等头高.png",
+      "字节": 3492260,
+      "sha256": "9f15c28a3d43afb2fcdb293032f0d1dcc8638e0f8d294b1dda046b8e02509d04",
       "修改时间": "2026-12-27"
     },
     {
