@@ -1,3 +1,5 @@
+[![进入甶丶的 AI 娘角色图鉴官网 · FUZHU STUDIO](.github/gallery.webp)](https://fuzhu-ai-chan.github.io/ai-chan-designs/)
+
 # AI 娘角色库 · @甶丶
 
 **[在线浏览角色图鉴 ↗](https://fuzhu-ai-chan.github.io/ai-chan-designs/)**　·　[全部角色](https://fuzhu-ai-chan.github.io/ai-chan-designs/#gallery)　·　[社区差分](https://fuzhu-ai-chan.github.io/ai-chan-designs/#community)　·　[限定企划](https://fuzhu-ai-chan.github.io/ai-chan-designs/#special)
