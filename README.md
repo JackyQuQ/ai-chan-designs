@@ -1,5 +1,8 @@
 # AI 娘角色库 · @甶丶
 
+**[在线浏览角色图鉴 ↗](https://fuzhu-ai-chan.github.io/ai-chan-designs/)**　·　[全部角色](https://fuzhu-ai-chan.github.io/ai-chan-designs/#gallery)　·　[社区差分](https://fuzhu-ai-chan.github.io/ai-chan-designs/#community)　·　[限定企划](https://fuzhu-ai-chan.github.io/ai-chan-designs/#special)
+在网站切换造型、放大立绘；点击角色详情中的 GitHub 链接回到这里查看对应版本。使用素材前请先阅读下方的署名与许可说明。
+
 这里是**我自己设计的 AI 拟人（AI 娘）角色的设定与立绘**。每个角色一套标准物料：三形态立绘、三视图、补充设定、Q 版、头像。
 
 角色设计与制作由 **@甶丶** 负责，视觉素材使用 AI 辅助生成。
