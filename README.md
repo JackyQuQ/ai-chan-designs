@@ -78,7 +78,7 @@
 > [!IMPORTANT]
 > **与原创主库严格隔离**：[`衍生差分区/`](衍生差分区/) 与上方 28 位由 `@甶丶` 原创设计的 AI 娘主库（`角色/`）**完全分开**，仅收录基于社区既有热门 AI 娘形象重新绘制的多子型号 / 多参数档位改版立绘，**不含任何原作者原图**。
 > - **DeepSeek 娘（鲸鱼娘）**：原角色设计来源 **上善无形 & ZipZipPipe**（原角色依原作者约定遵循 CC BY-NC）；
-> - **Gemini / Claude / GPT / Qwen / GLM / Kimi / Mistral**：原角色设计来源 **ZipZipPipe**；
+> - **Gemini / Claude / GPT / Qwen / GLM / Kimi / Mistral / Grok**：原角色设计来源 **ZipZipPipe**；
 > - 本区衍生绘制图均依 **CC BY-NC-SA 4.0** 共享（**严禁商用**，二次使用请同时保留原角色设计者与 `@甶丶` 署名；如原作者或相关权利方认为不妥，提 Issue 或联系 B 站 [@甶丶](https://space.bilibili.com/1758596086) 核实即删）。
 
 | 衍生家族 | 目录 | 差分立绘 | 对比图 | 原角色设计来源 |
@@ -90,9 +90,10 @@
 | **GLM 智谱娘（3 档 · 狐耳女仆 · 含 GLM-Flash 翻新、GLM-5.4 与 GLM-5.5，已下架原作者原立绘旗舰，旧版均归档）** | [`衍生差分区/glm/`](衍生差分区/glm/) | 3 | 1 | ZipZipPipe |
 | **Kimi 娘（月之暗面乐手 · 3 档 · 新增 K2.8 单簧管中档，含 K3.2 Flash 与 K3.1 Pro，旧版归档）** | [`衍生差分区/kimi/`](衍生差分区/kimi/) | 3 | 1 | ZipZipPipe |
 | **Mistral 娘（法国火枪手猫娘 · 2 档 · 新增 Mistral 5 Nano 可颂双弯刀与 Flash 细法棍刺剑）** | [`衍生差分区/mistral/`](衍生差分区/mistral/) | 2 | 1 | ZipZipPipe |
+| **Grok 娘（黑洞与日蚀 · 2 档 · 预判 Grok 4.8 与 Grok 5 渔网袜月蚀战镰双档）** | [`衍生差分区/grok/`](衍生差分区/grok/) | 2 | 1 | ZipZipPipe |
 | **DeepSeek 娘（Flash 档）** | [`衍生差分区/deepseek/`](衍生差分区/deepseek/) | 1 | — | 上善无形 & ZipZipPipe（CC BY-NC） |
 
-详见 [`衍生差分区/README.md`](衍生差分区/README.md)（共 8 家族 / 43 张现行差分立绘 + 14 张并排对比图 + 51 张旧版归档 = 108 张；原旧版豆包 4 档衍生已随原创 #27 `ByteDance Seed 娘` 入库而下架）。
+详见 [`衍生差分区/README.md`](衍生差分区/README.md)（共 9 家族 / 45 张现行差分立绘 + 15 张并排对比图 + 51 张旧版归档 = 111 张；原旧版豆包 4 档衍生已随原创 #27 `ByteDance Seed 娘` 入库而下架）。
 
 ## 限定皮肤区（节日 / 主题大立绘限定皮肤）
 
