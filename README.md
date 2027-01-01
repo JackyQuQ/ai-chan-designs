@@ -47,7 +47,7 @@
 | **WorkBuddy 娘** | 腾讯 WorkBuddy | 13 | ✅ 13 张齐 |
 | **MAI 娘** | 微软 Microsoft AI | 13 | ✅ 13 张齐 |
 | **混元娘** | 腾讯混元大模型（Hunyuan）| 15 | ✅ 13 张标准包齐（玄幻×科幻；2026-12-22 升级 `a/b` 小档为 4.1 Flash 踏冰／磁浮疾掠动态版）+ 2 张旧版小档归档（[`06_旧版小档归档_1222/`](角色/hunyuan/06_旧版小档归档_1222/)）|
-| **StepFun 娘** | 阶跃星辰（StepFun）| 13 | ✅ 13 张齐（奇幻×科幻）|
+| **StepFun 娘** | 阶跃星辰（StepFun）| 13 | ✅ 13 张齐（奇幻×科幻；2027-01-02 精修中/小双线 4 张立绘面部对称度并同步刷新补充设定）|
 | **MiniMax 娘** | 稀宇科技 MiniMax（海螺 / 星野）| 22 | ✅ 13 张标准包齐 + 9 张群聊表情包（[`06_表情包/`](角色/minimax/06_表情包/)，奇幻×科幻，Mini/Mid/Max 三档）|
 | **Muse 娘** | Meta Muse（Glimmer / Ember / Spark / Wonder Full）| 20 | ✅ 15 张四档满编（2026-12-20 全面翻新 `Ember a/b` 余烬邮差橘鹤版与 `Wonder Full a/b` 年轻高定星光六瓣环版并刷新双线四档补充设定，1:1 等头高 `4.2H → 5.2H → 6.1H → 7.0H`）+ 5 张 11-26 初版归档（[`06_旧版Ember与Wonder归档_1220/`](角色/muse/06_旧版Ember与Wonder归档_1220/)）|
 | **Nemotron 娘** | NVIDIA Nemotron（Nano / Super / Ultra）| 13 | ✅ 13 张齐（奇幻×科幻，Nano/Super/Ultra 三档）|

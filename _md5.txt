@@ -390,15 +390,15 @@ cf0e6b3e8bc0fff2bfe707073b508f9462e2ae25fd343e38e393c207845356d6  角色/senseno
 6588de1f295872199f58f77ee42cf315d7234a7dd10196b17c09593b7df4570e  角色/sensenova/04_Q版/sensenova Q版 b.png
 ee1a2579199e17fef08a10531a270e76b561c1f7464dc00df5bf052332b4483d  角色/sensenova/05_头像/sensenova 头像 a.png
 d54d3a6232542326c0d18328f2ed39dce5d583aa1074ee8f4889aecbbfcab120  角色/sensenova/05_头像/sensenova 头像 b.png
-bb8021e957fe3f4b9cb01c9e77a83cbc3203f16dbf7507b4686cb8508a4a6086  角色/step/01_立绘/step a 中.png
+cd06d3998058363ce68aa5a9ac1c8898bded6887a802214e2ad63ff81e82f62d  角色/step/01_立绘/step a 中.png
 d6d9504ee5f639a02b938328bdfa513d6dbec9b03acda950ea9d8ae2b671c590  角色/step/01_立绘/step a 大.png
-39fc7fbb4edaa3ee29cb4ebda2d262f32190eaaf52fc1f5fbbce6d869811787d  角色/step/01_立绘/step a 小.png
-f6fea603bf90fa2dfd6ba6069ba3c5b9e75130fc8ec10b2f27967755f782ea41  角色/step/01_立绘/step b 中.png
+b9f7b2079b486c99531691cd5cf39f30a4d9ab06184fa0291ef4617a588e8ada  角色/step/01_立绘/step a 小.png
+f1b5b79a01f9c2f15cfb4905062eac4418038eebfb57fbd12be6b84d3bcb9fbc  角色/step/01_立绘/step b 中.png
 92f02344605f03f0ab2b32f26528b3fcd1a336802284654b78ac8bf9ed8e2393  角色/step/01_立绘/step b 大.png
-6d698d2504e24e62cdf22d0511ffaa1422dfa2f1d8e6f9634eedea0a3cfb7904  角色/step/01_立绘/step b 小.png
+a8e674d3ec422dad9a9d71c0bf2d8a2c9ede305af934e4c0a1f1c97dcaa1a820  角色/step/01_立绘/step b 小.png
 f65276f871777f1f5944056d30656d34e06fb1c02465742299c52e0650bc4325  角色/step/02_三视图/step 三视图 奇幻.png
 d070db150a30ae8f82f71fdaa32cdce2ee26f831dbd306a6f19025b0262c07aa  角色/step/02_三视图/step 三视图 科技.png
-be37f1f90566220def35ddaed77798d0b5d7acfd215c2724954b8017dcc350b7  角色/step/03_补充设定/step 补充设定.png
+022ec3c981b93d7b8622a30baa184f7f9f204a3e9efc9dc615cd68ed1ad113c6  角色/step/03_补充设定/step 补充设定.png
 608c9bafad3164a19b8a345be2d619f0ca1339665ae3cc5bff715fd75e9f50f7  角色/step/04_Q版/step Q版 a.png
 a5da3a5c3d955e082fdd573edb9817dc804c0fb8d18baf8f513bda171249d5f9  角色/step/04_Q版/step Q版 b.png
 fd6c8426dc3258f6b01368534049cf6a0d5efad339453d801c5ddae00ae3e947  角色/step/05_头像/step 头像 a.png
