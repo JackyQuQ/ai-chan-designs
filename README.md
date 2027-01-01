@@ -94,7 +94,7 @@
 | **GLM 智谱娘（3 档 · 狐耳女仆 · 含 GLM-Flash 翻新、GLM-5.4 与 GLM-5.5，已下架原作者原立绘旗舰，旧版均归档）** | [`衍生差分区/glm/`](衍生差分区/glm/) | 3 | 1 | ZipZipPipe |
 | **Kimi 娘（月之暗面乐手 · 3 档 · 新增 K2.8 单簧管中档，含 K3.2 Flash 与 K3.1 Pro，旧版归档）** | [`衍生差分区/kimi/`](衍生差分区/kimi/) | 3 | 1 | ZipZipPipe |
 | **Mistral 娘（法国火枪手猫娘 · 2 档 · 新增 Mistral 5 Nano 可颂双弯刀与 Flash 细法棍刺剑）** | [`衍生差分区/mistral/`](衍生差分区/mistral/) | 2 | 1 | ZipZipPipe |
-| **Grok 娘（黑洞与日蚀 · 2 档 · 预判 Grok 4.8 与 Grok 5 渔网袜月蚀战镰双档）** | [`衍生差分区/grok/`](衍生差分区/grok/) | 2 | 1 | ZipZipPipe |
+| **Grok 娘（黑洞与日蚀 · 2 档 · Grok 5［1.8T］与 Grok-3.6T［3.6T 巨像日蚀女皇］双档）** | [`衍生差分区/grok/`](衍生差分区/grok/) | 2 | 1 | ZipZipPipe |
 | **DeepSeek 娘（鲸鱼女仆 · 2 档 · 12-30 翻新 V4.1-Flash 肥鱼茶壶白米饭版并新增 V4 Pro 深海六分仪大女仆长，旧 Flash 归档）** | [`衍生差分区/deepseek/`](衍生差分区/deepseek/) | 2 | 1 | 上善无形 & ZipZipPipe（CC BY-NC） |
 
 详见 [`衍生差分区/README.md`](衍生差分区/README.md)（共 9 家族 / 46 张现行差分立绘 + 16 张并排对比图 + 52 张旧版归档 = 114 张；原旧版豆包 4 档衍生已随原创 #27 `ByteDance Seed 娘` 入库而下架）。
